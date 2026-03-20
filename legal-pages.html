@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy & About – Lokesh Tools</title>
+  <meta name="description" content="Privacy Policy, About Us and Contact information for all tools by Lokesh913125."/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #F8F9FF;
+      --white: #FFFFFF;
+      --text: #1A1A2E;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+      --accent: #6366F1;
+      --accent-dim: rgba(99,102,241,0.08);
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+    body::before { content:''; position:fixed; top:0; left:0; right:0; height:4px; background:linear-gradient(90deg,#6366F1,#EC4899,#F59E0B); }
+
+    .wrap { max-width:780px; margin:0 auto; padding:0 20px; }
+
+    /* HEADER */
+    header { padding:28px 0 22px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .logo { font-size:1.3rem; font-weight:800; color:var(--accent); letter-spacing:-0.02em; }
+    .logo small { display:block; font-size:0.68rem; font-weight:500; color:var(--muted); }
+
+    /* NAV TABS */
+    .nav-tabs { display:flex; gap:4px; background:var(--white); border:1px solid var(--border); border-radius:12px; padding:4px; margin:28px 0 36px; flex-wrap:wrap; }
+    .nav-tab { flex:1; min-width:100px; padding:10px 16px; border-radius:8px; border:none; background:transparent; color:var(--muted); font-size:0.85rem; font-weight:700; font-family:'Plus Jakarta Sans',sans-serif; cursor:pointer; transition:all 0.15s; text-align:center; }
+    .nav-tab:hover { color:var(--text); }
+    .nav-tab.active { background:var(--accent); color:white; }
+
+    /* SECTIONS */
+    .section { display:none; }
+    .section.active { display:block; }
+
+    /* CONTENT */
+    .page-title { font-size:1.8rem; font-weight:800; letter-spacing:-0.03em; margin-bottom:8px; }
+    .page-sub { color:var(--muted); font-size:0.9rem; margin-bottom:32px; }
+    .last-updated { display:inline-block; background:var(--accent-dim); color:var(--accent); font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:6px; margin-bottom:24px; }
+
+    .content-block { background:var(--white); border:1px solid var(--border); border-radius:14px; padding:24px; margin-bottom:16px; }
+    .content-block h2 { font-size:1rem; font-weight:800; margin-bottom:10px; color:var(--text); display:flex; align-items:center; gap:8px; }
+    .content-block p { font-size:0.88rem; color:var(--muted); line-height:1.7; margin-bottom:8px; }
+    .content-block p:last-child { margin-bottom:0; }
+    .content-block ul { padding-left:18px; }
+    .content-block ul li { font-size:0.88rem; color:var(--muted); line-height:1.7; margin-bottom:4px; }
+
+    /* ABOUT */
+    .sites-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:12px; margin-bottom:16px; }
+    .site-card { background:var(--white); border:1px solid var(--border); border-radius:12px; padding:16px; transition:border-color 0.15s; text-decoration:none; color:var(--text); display:block; }
+    .site-card:hover { border-color:var(--accent); }
+    .site-card .site-icon { font-size:1.8rem; margin-bottom:8px; }
+    .site-card .site-name { font-size:0.88rem; font-weight:700; margin-bottom:3px; }
+    .site-card .site-desc { font-size:0.75rem; color:var(--muted); }
+
+    /* CONTACT */
+    .contact-item { display:flex; align-items:center; gap:14px; background:var(--white); border:1px solid var(--border); border-radius:12px; padding:18px; margin-bottom:12px; }
+    .contact-icon { font-size:1.5rem; flex-shrink:0; }
+    .contact-label { font-size:0.75rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:3px; }
+    .contact-value { font-size:0.9rem; font-weight:600; color:var(--text); }
+    .contact-value a { color:var(--accent); text-decoration:none; }
+
+    footer { text-align:center; padding:32px 0; color:var(--muted); font-size:0.78rem; border-top:1px solid var(--border); margin-top:20px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">
+      🛠️ Lokesh Tools
+      <small>Free Online Tools · No Login Required</small>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('privacy', this)">🔒 Privacy Policy</button>
+    <button class="nav-tab" onclick="showSection('about', this)">👋 About Us</button>
+    <button class="nav-tab" onclick="showSection('contact', this)">📧 Contact</button>
+    <button class="nav-tab" onclick="showSection('disclaimer', this)">⚖️ Disclaimer</button>
+  </div>
+
+  <!-- PRIVACY POLICY -->
+  <div class="section active" id="section-privacy">
+    <div class="page-title">🔒 Privacy Policy</div>
+    <div class="page-sub">How we handle your data across all our tools</div>
+    <span class="last-updated">Last Updated: March 2025</span>
+
+    <div class="content-block">
+      <h2>📋 Overview</h2>
+      <p>This Privacy Policy applies to all tools and websites operated by Lokesh Tools including: Indian Fake Data Generator, Resume Maker, TempMail India, Hindi OCR Tool, DevToolbox, and AIToolsHub.</p>
+      <p>We are committed to protecting your privacy. This policy explains what data we collect (if any), how we use it, and your rights.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>📊 Data We Collect</h2>
+      <p>We collect minimal data to provide our services:</p>
+      <ul>
+        <li><strong>Usage Data:</strong> Anonymous page views and tool usage via Google Analytics</li>
+        <li><strong>Cookies:</strong> Google AdSense may use cookies to show relevant ads</li>
+        <li><strong>No Personal Data:</strong> We do NOT collect your name, email, phone or any personal information</li>
+        <li><strong>No Account:</strong> All our tools work without login or signup</li>
+      </ul>
+    </div>
+
+    <div class="content-block">
+      <h2>🍪 Cookies & Advertising</h2>
+      <p>We use Google AdSense to display advertisements. Google may use cookies to show personalized ads based on your browsing history.</p>
+      <p>You can opt out of personalized ads by visiting <a href="https://adssettings.google.com" target="_blank" style="color:var(--accent)">Google Ads Settings</a>.</p>
+      <p>We also use Google Analytics to understand how users interact with our tools. This data is anonymous and aggregated.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>🛡️ How We Protect Your Data</h2>
+      <ul>
+        <li>All tools process data locally in your browser — nothing is sent to our servers</li>
+        <li>Resume data, OCR images, and generated content never leave your device</li>
+        <li>Temp mail is handled by third-party mail.tm API under their privacy policy</li>
+        <li>We use HTTPS on all our sites for secure connections</li>
+      </ul>
+    </div>
+
+    <div class="content-block">
+      <h2>🔗 Third Party Services</h2>
+      <p>Our tools may use these third-party services:</p>
+      <ul>
+        <li><strong>Google AdSense</strong> — Advertising (google.com/adsense)</li>
+        <li><strong>Google Analytics</strong> — Anonymous usage tracking</li>
+        <li><strong>Mail.tm API</strong> — Temporary email service</li>
+        <li><strong>Tesseract.js</strong> — OCR processing (runs locally)</li>
+        <li><strong>Google Fonts</strong> — Typography</li>
+      </ul>
+    </div>
+
+    <div class="content-block">
+      <h2>👶 Children's Privacy</h2>
+      <p>Our tools are not directed to children under 13. We do not knowingly collect any personal information from children.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>📝 Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. Continued use of our tools constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>📧 Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:lokesh913125@gmail.com" style="color:var(--accent)">lokesh913125@gmail.com</a></p>
+    </div>
+  </div>
+
+  <!-- ABOUT US -->
+  <div class="section" id="section-about">
+    <div class="page-title">👋 About Us</div>
+    <div class="page-sub">Free tools built for everyone — no login, no fees, ever.</div>
+
+    <div class="content-block">
+      <h2>🛠️ Who We Are</h2>
+      <p>Lokesh Tools is a collection of free online tools built by an Indian developer passionate about making useful utilities accessible to everyone — especially students, developers, and professionals in India.</p>
+      <p>Our mission is simple: build tools that solve real problems, work instantly, and require zero signup or payment.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>🚀 Our Tools</h2>
+    </div>
+
+    <div class="sites-grid">
+      <a class="site-card" href="https://lokesh913125.github.io/indian-fake-data/" target="_blank">
+        <div class="site-icon">🎲</div>
+        <div class="site-name">Indian Fake Data Generator</div>
+        <div class="site-desc">Generate realistic Indian test data</div>
+      </a>
+      <a class="site-card" href="https://lokesh913125.github.io/resume-maker/" target="_blank">
+        <div class="site-icon">📄</div>
+        <div class="site-name">Resume Maker</div>
+        <div class="site-desc">Free CV builder, PDF download</div>
+      </a>
+      <a class="site-card" href="https://lokesh913125.github.io/temp-mail-india/" target="_blank">
+        <div class="site-icon">📧</div>
+        <div class="site-name">TempMail India</div>
+        <div class="site-desc">Free disposable email address</div>
+      </a>
+      <a class="site-card" href="https://lokesh913125.github.io/hindi-ocr-tool/" target="_blank">
+        <div class="site-icon">🔤</div>
+        <div class="site-name">Hindi OCR Tool</div>
+        <div class="site-desc">Extract Hindi text from images</div>
+      </a>
+      <a class="site-card" href="https://lokesh913125.github.io/devtoolbox/" target="_blank">
+        <div class="site-icon">💻</div>
+        <div class="site-name">DevToolbox</div>
+        <div class="site-desc">JSON, Password, Base64 tools</div>
+      </a>
+      <a class="site-card" href="https://lokesh913125.github.io/ai-tools-hub/" target="_blank">
+        <div class="site-icon">🤖</div>
+        <div class="site-name">AIToolsHub</div>
+        <div class="site-desc">Best AI tools directory</div>
+      </a>
+    </div>
+
+    <div class="content-block">
+      <h2>💡 Our Philosophy</h2>
+      <ul>
+        <li>✅ Always free — no paywalls, no subscriptions</li>
+        <li>✅ No login required — use instantly</li>
+        <li>✅ Privacy first — data stays in your browser</li>
+        <li>✅ Mobile friendly — works on all devices</li>
+        <li>✅ No bloat — fast and focused tools</li>
+      </ul>
+    </div>
+
+    <div class="content-block">
+      <h2>📈 How We Sustain</h2>
+      <p>Our tools are completely free to use. We sustain through Google AdSense advertisements displayed on our pages. These ads help us keep the tools running and add new ones regularly.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section" id="section-contact">
+    <div class="page-title">📧 Contact Us</div>
+    <div class="page-sub">Have a question, suggestion or found a bug? We'd love to hear from you!</div>
+
+    <div class="contact-item">
+      <div class="contact-icon">📧</div>
+      <div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value"><a href="mailto:lokesh913125@gmail.com">lokesh913125@gmail.com</a></div>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="contact-icon">🐙</div>
+      <div>
+        <div class="contact-label">GitHub</div>
+        <div class="contact-value"><a href="https://github.com/lokesh913125" target="_blank">github.com/lokesh913125</a></div>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="contact-icon">🌐</div>
+      <div>
+        <div class="contact-label">Website</div>
+        <div class="contact-value"><a href="https://lokesh913125.github.io" target="_blank">lokesh913125.github.io</a></div>
+      </div>
+    </div>
+
+    <div class="content-block" style="margin-top:16px">
+      <h2>💬 Response Time</h2>
+      <p>We typically respond within 24-48 hours. For bug reports, please mention the tool name and describe the issue clearly.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>🛠️ Report a Bug</h2>
+      <p>Found something broken? Please email us with:</p>
+      <ul>
+        <li>Tool name (e.g. Resume Maker)</li>
+        <li>What you were trying to do</li>
+        <li>What happened instead</li>
+        <li>Your browser and device (optional)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- DISCLAIMER -->
+  <div class="section" id="section-disclaimer">
+    <div class="page-title">⚖️ Disclaimer</div>
+    <div class="page-sub">Important information about using our tools</div>
+
+    <div class="content-block">
+      <h2>⚠️ General Disclaimer</h2>
+      <p>All tools provided by Lokesh Tools are for informational and educational purposes only. We make no warranties about the accuracy, reliability or completeness of any information generated by our tools.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>🎲 Fake Data Generator</h2>
+      <p>All data generated by the Indian Fake Data Generator is completely fictional. Any resemblance to real persons, addresses, or identification numbers is purely coincidental. Do not use generated data for illegal purposes.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>📧 Temp Mail</h2>
+      <p>Temporary email addresses are provided for legitimate privacy protection purposes only. Do not use temp mail to violate terms of service of other websites or for any illegal activity.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>🔤 OCR Tool</h2>
+      <p>OCR accuracy may vary depending on image quality. We are not responsible for any errors in extracted text. Always verify important text manually.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>📄 Resume Maker</h2>
+      <p>We are not responsible for job application outcomes. Always review your resume before submitting to employers.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>🔗 External Links</h2>
+      <p>Our AI Tools Hub contains links to third-party websites. We are not responsible for the content, privacy practices, or availability of those sites.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2025 Lokesh Tools · All Rights Reserved · <a href="#" onclick="showSection('privacy',document.querySelector('.nav-tab'))" style="color:var(--accent);text-decoration:none">Privacy Policy</a></p>
+</footer>
+
+<script>
+window.showSection = function(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById('section-' + id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+};
+</script>
+</body>
+</html>
